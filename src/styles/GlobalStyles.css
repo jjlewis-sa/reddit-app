@@ -1,0 +1,76 @@
+/* Global Styles for Reddit Clone */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #dae0e6;
+  color: #1c1c1c;
+  line-height: 1.6;
+}
+
+/* Responsive typography */
+html {
+  font-size: 16px;
+}
+
+/* Responsive grid */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Responsive flex */
+.flex {
+  display: flex;
+  gap: 20px;
+}
+
+/* Responsive buttons */
+button {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Responsive cards */
+.card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+/* Responsive typography */
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.2;
+  margin-bottom: 0.5em;
+}
+
+/* Responsive spacing */
+.spacing {
+  margin: 20px 0;
+}
+
+/* Responsive animations */
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Responsive scroll */
+.scroll-container {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Responsive focus */
+:focus {
+  outline: 2px solid #ff4500;
+  outline-offset: 2px;
+}
